@@ -1,0 +1,193 @@
+{
+  "nome": "Rafaela Alencar",
+  "marca": "ralencar",
+  "slug": "ralencar",
+  "local": "Marília, São Paulo, Brasil",
+  "negocio": "Designer gráfica e diretora de arte com mais de oito anos de experiência em agências, marketing, direção criativa, branding e conteúdo digital.",
+  "publico": "Equipes e marcas que buscam direção de arte, identidade visual, campanhas e conteúdo digital.",
+  "acao": "Explorar o portfólio e entrar em contato por WhatsApp ou e-mail.",
+  "materiais": {
+    "portfolio_atual": "https://ralencar.framer.website/",
+    "pasta_local": "/Users/rafaela.alencar/Documents/Mac Windows/Meu site UX",
+    "logo": "/Users/rafaela.alencar/Documents/Mac Windows/Meu site UX/Branding/Rafaela_Alencar_logotype.svg",
+    "projetos_locais": [
+      "Mideo",
+      "Le Wagon",
+      "Vitor Aki",
+      "Felipe Umeda",
+      "Vitoria Umeda",
+      "Social media ticker",
+      "Tauste",
+      "SPSP",
+      "TCL",
+      "Norton",
+      "IOB"
+    ],
+    "observacao": "O conteúdo atual do portfólio será aproveitado quando acessível. Projetos futuros ficam privados até serem marcados explicitamente como públicos."
+  },
+  "identidade": {
+    "cores_informadas": {
+      "cinza": "#EAEAEA",
+      "rosa": "#F26DC4",
+      "laranja": "#F26444",
+      "roxo": "#8D6AD9"
+    },
+    "cores_do_logotipo": {
+      "papel": "#E9E9E9",
+      "grafite": "#2E3039",
+      "laranja": "#F26444"
+    },
+    "fontes": "A definir na direção visual; combinar leitura editorial com detalhes digitais.",
+    "arquivo_logo": "/Users/rafaela.alencar/Documents/Mac Windows/Meu site UX/Branding/Rafaela_Alencar_logotype.svg"
+  },
+  "clima": [
+    "tech",
+    "editorial",
+    "expressivo"
+  ],
+  "referencias": [
+    "https://www.behance.net/gallery/245516287/Portfolio-2026",
+    "https://pin.it/1x2QLc5Qb",
+    "https://pin.it/6yFfayiGh"
+  ],
+  "copy": "Escrever a partir das informações confirmadas, sem inventar clientes, prêmios, resultados ou depoimentos.",
+  "whatsapp": {
+    "numero": "5514996236726",
+    "mensagem": "Olá, Rafaela! Vi seu portfólio e gostaria de conversar sobre um projeto."
+  },
+  "email": "rafaela.alencar@gmail.com",
+  "formulario": false,
+  "experiencias": [
+    {
+      "cargo": "Art Director",
+      "empresa": "Agência F2F",
+      "periodo": "Jul 2026 – atual",
+      "local": "São Paulo, remoto"
+    },
+    {
+      "cargo": "Exchange Student",
+      "empresa": "Cultural Care Au Pair",
+      "periodo": "Jan 2025 – Jun 2026",
+      "local": "San Francisco, Califórnia"
+    },
+    {
+      "cargo": "Art Director",
+      "empresa": "Agência F2F",
+      "periodo": "Mar 2022 – Jan 2025",
+      "local": "São Paulo"
+    },
+    {
+      "cargo": "Marketing Assistant",
+      "empresa": "SPSP Oficial – Grupo Empresarial de Serviços",
+      "periodo": "Nov 2021 – Mar 2022",
+      "local": "Marília, SP"
+    },
+    {
+      "cargo": "Diretor de arte júnior",
+      "empresa": "Mustache Comunicação e Marketing",
+      "periodo": "Aug 2020 – Nov 2021",
+      "local": "Marília, SP"
+    },
+    {
+      "cargo": "Auxiliar de Marketing",
+      "empresa": "Tauste Supermercados",
+      "periodo": "May 2018 – Aug 2020",
+      "local": "Marília, SP"
+    },
+    {
+      "cargo": "Pré-impressão de design gráfico",
+      "empresa": "Studiolaser",
+      "periodo": "Sep 2017 – May 2018",
+      "local": "Marília, SP"
+    },
+    {
+      "cargo": "Estagiário de serviços de criação",
+      "empresa": "BR Shop",
+      "periodo": "Jul 2017 – Sep 2017",
+      "local": "Marília, SP"
+    },
+    {
+      "cargo": "Jovem Aprendiz Trade Marketing",
+      "empresa": "Marilan Alimentos S/A",
+      "periodo": "Jan 2015 – Jan 2016",
+      "local": "Brasil"
+    }
+  ],
+  "midia": {
+    "video": "openrouter",
+    "video_arquivo": null,
+    "fotos": [
+      "proprias",
+      "openrouter"
+    ],
+    "fotos_pasta": "/Users/rafaela.alencar/Documents/Mac Windows/Meu site UX",
+    "personagem": "Avatar próprio existente em Meu site UX/Avatar AI; manter personagem reconhecível ao variar roupa e ambiente.",
+    "animacao": "Uma abertura controlada pela rolagem; piscada e movimentos sutis, sem animação em loop nas demais seções.",
+    "chave_openrouter_configurada": true,
+    "video_plano": {
+      "principal": "8 segundos, plano contínuo, avatar entra no quarto, vai até a TV CRT e a tela acende; movimento sutil de caminhada, piscada e ritmo de fones.",
+      "variacao": "5 segundos, segunda composição de avatar e ambiente para a seção de trabalho, sem loop.",
+      "tv_screen": "A tela do vídeo fica neutra e recebe a interface real dos projetos em sobreposição, atualizada conforme o scroll.",
+      "modelo_proposto": "Wan 3.0 via OpenRouter, com o avatar existente como referência.",
+      "custo_estimado_usd": {
+        "segundos": 13,
+        "inicial": 0.39,
+        "com_uma_nova_tentativa_por_clipe": 0.78,
+        "base_por_segundo": 0.03,
+        "observacao": "Preço inicial; conferir custo final para resolução e execução escolhidas."
+      }
+    }
+  },
+  "privacidade_projetos": {
+    "novos_projetos": "privado por padrão",
+    "publicar_somente_com": "marcação explícita de público pela usuária"
+  },
+  "idiomas": {
+    "padrao": "English",
+    "alternativa": "Português (Brasil)",
+    "motivo": "O portfólio atual e as referências de projeto usam inglês e português; uma troca simples atende os dois públicos."
+  },
+  "referencias_visuais_recebidas": {
+    "site_atual": "Captura de página longa enviada pela usuária: avatar no quarto, fundo escuro, projetos Le Wagon, SEMP TCL, Merz/Norton/IOB, Mideo, Vitor Aki, Vitória, Felipe, social, vídeo, sobre e experiência.",
+    "direcao_desejada": "Reorganizar com mais respiro, hierarquia editorial e transições fluidas, mantendo o avatar e a identidade de ralencar.",
+    "tv_crt": "O avatar entra no quarto com fones; uma TV CRT mostra trabalhos cuja composição e conteúdo mudam em sincronia com a rolagem real do site. A tela terá uma composição HTML/CSS sobreposta, para usar capturas reais sem texto ilegível gerado.",
+    "le_wagon": "Tornar as três landing pages navegáveis em uma apresentação interativa, mantendo as artes originais e o resultado informado de +15% em CTR para o CTA de aprofundamento."
+  },
+  "projetos_detalhados": [
+    {
+      "nome": "Le Wagon",
+      "entrega": "Três landing pages responsivas, estratégia UX/UI e assets visuais",
+      "data": "Abr 2023",
+      "funcao": "UI/UX Designer",
+      "resultado_informado": "+15% CTR no CTA de aprofundamento",
+      "origem": "capturas enviadas pela usuária e pasta local LW",
+      "publicado": true
+    },
+    {
+      "nome": "SEMP TCL",
+      "entrega": "Key visuals sazonais de varejo e narrativas de produto",
+      "data": "Ago 2023",
+      "funcao": "Designer",
+      "origem": "capturas enviadas pela usuária e pasta local Novos cards 2026",
+      "publicado": true
+    },
+    {
+      "nome": "Mideo",
+      "entrega": "Branding, naming, sistema digital e social",
+      "origem": "pasta local Mideo",
+      "publicado": true
+    },
+    {
+      "nome": "Vitor Aki, Vitória Umeda e Felipe Umeda",
+      "entrega": "Identidades visuais e aplicações de marca",
+      "origem": "pastas locais",
+      "publicado": true
+    },
+    {
+      "nome": "Projetos futuros",
+      "entrega": "A adicionar",
+      "publicado": false,
+      "padrao_visibilidade": "privado"
+    }
+  ]
+}
